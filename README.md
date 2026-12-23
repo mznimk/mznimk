@@ -48,8 +48,8 @@
 
 | Certificate | Issuer | Year | View |
 | :--- | :--- | :---: | :---: |
-| ชื่อเกียรติบัตร 1 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2026 | [Open](https://github.com/mznimk/certificates/blob/main/cert-1.png) |
-| ชื่อเกียรติบัตร 2 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-2.png) |
+| ชื่อเกียรติบัตร 1 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2026 | [Open](https://github.com/mznimk/certificates/blob/main/cert-1.pdf) |
+| ชื่อเกียรติบัตร 2 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-2.pdf) |
 
 ---
 
