@@ -51,6 +51,7 @@
 | Google Prompting Essentials | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-1.pdf) |
 | Google AI Essentails | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-2.pdf) |
 | Introduction to AI | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.pdf) |
+| NETWORK CABLING for Engineering | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.pdf) |
 
 ---
 
@@ -62,6 +63,3 @@
 [![Email](https://img.shields.io/badge/Email-peapoor7%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:peapoor7@gmail.com)
 
 ---
-
-### 📊 GitHub Stats
-![mznimk's GitHub stats](https://github-readme-stats.vercel.app/api?username=mznimk&show_icons=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0d1117&hide_border=true)
