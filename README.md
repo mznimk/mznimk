@@ -53,6 +53,18 @@
 | Introduction to AI | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.pdf) |
 | NETWORK CABLING for Engineering | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.jpg) |
 
+<details>
+<summary><b>Preview Certificates (คลิกเพื่อดูรูปเกียรติบัตร)</b></summary>
+
+<br>
+
+| | |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-1.pdf" width="360" alt="Certificate 1"><br><sub>ชื่อเกียรติบัตร 1</sub> | <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-2.pdf" width="360" alt="Certificate 2"><br><sub>ชื่อเกียรติบัตร 2</sub> |
+| <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-3.pdf" width="360" alt="Certificate 3"><br><sub>ชื่อเกียรติบัตร 3</sub> | <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-4.jpg" width="360" alt="Certificate 4"><br><sub>ชื่อเกียรติบัตร 4</sub> |
+
+</details>
+
 ---
 
 ## 📬 Contact & Socials
