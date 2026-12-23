@@ -48,10 +48,11 @@
 
 | Certificate | Issuer | Year | View |
 | :--- | :--- | :---: | :---: |
-| Google Prompting Essentials | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-1.pdf) |
-| Google AI Essentails | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-2.pdf) |
-| Introduction to AI | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.pdf) |
-| NETWORK CABLING for Engineering | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.jpg) |
+| Google Prompting Essentials | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-1.jpg) |
+| Google AI Essentails | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-2.jpg) |
+| Introduction to AI | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.jpg) |
+| NETWORK CABLING for Engineering | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-4.jpg) |
+| สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร | Microsoft | 2026 | [Open](https://github.com/mznimk/certificates/blob/main/cert-5.jpg) |
 
 <details>
 <summary><b>Preview Certificates (คลิกเพื่อดูรูปเกียรติบัตร)</b></summary>
@@ -60,8 +61,9 @@
 
 | | |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-1.pdf" width="360" alt="Certificate 1"><br><sub>ชื่อเกียรติบัตร 1</sub> | <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-2.pdf" width="360" alt="Certificate 2"><br><sub>ชื่อเกียรติบัตร 2</sub> |
-| <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-3.pdf" width="360" alt="Certificate 3"><br><sub>ชื่อเกียรติบัตร 3</sub> | <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-4.jpg" width="360" alt="Certificate 4"><br><sub>ชื่อเกียรติบัตร 4</sub> |
+| <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-1.jpg" width="360" alt="Certificate 1"><br><sub>Google Prompting Essentials</sub> | <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-2.jpg" width="360" alt="Certificate 2"><br><sub>Google AI Essentails</sub> |
+| <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-3.jpg" width="360" alt="Certificate 3"><br><sub>Introduction to AI</sub> | <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-4.jpg" width="360" alt="Certificate 4"><br><sub>NETWORK CABLING for Engineering</sub> | <img src="https://raw.githubusercontent.com/mznimk/certificates/main/cert-5.jpg" width="360" alt="Certificate 5"><br><sub>สร้างคลิปและโปสเตอรดวย AI แบบมือโปร</sub> |
+
 
 </details>
 
