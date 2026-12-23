@@ -48,8 +48,9 @@
 
 | Certificate | Issuer | Year | View |
 | :--- | :--- | :---: | :---: |
-| ชื่อเกียรติบัตร 1 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2026 | [Open](https://github.com/mznimk/certificates/blob/main/cert-1.pdf) |
-| ชื่อเกียรติบัตร 2 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-2.pdf) |
+| Google Prompting Essentials | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-1.pdf) |
+| Google AI Essentails | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-2.pdf) |
+| Introduction to AI | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.pdf) |
 
 ---
 
