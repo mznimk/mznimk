@@ -51,7 +51,7 @@
 | Google Prompting Essentials | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-1.pdf) |
 | Google AI Essentails | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-2.pdf) |
 | Introduction to AI | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.pdf) |
-| NETWORK CABLING for Engineering | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.pdf) |
+| NETWORK CABLING for Engineering | Google | 2025 | [Open](https://github.com/mznimk/certificates/blob/main/cert-3.jpg) |
 
 ---
 
