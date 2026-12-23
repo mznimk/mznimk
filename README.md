@@ -48,19 +48,8 @@
 
 | Certificate | Issuer | Year | View |
 | :--- | :--- | :---: | :---: |
-| ชื่อเกียรติบัตร 1 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2026 | [Open](./certificates/cert-1.png) |
-| ชื่อเกียรติบัตร 2 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2025 | [Open](./certificates/cert-2.png) |
-
-<details>
-<summary><b>Preview Certificates (คลิกเพื่อดูรูปเกียรติบัตร)</b></summary>
-
-<br>
-
-| | |
-| :---: | :---: |
-| <img src="./certificates/cert-1.png" width="360" alt="Certificate 1"><br><sub>ชื่อเกียรติบัตร 1</sub> | <img src="./certificates/cert-2.png" width="360" alt="Certificate 2"><br><sub>ชื่อเกียรติบัตร 2</sub> |
-
-</details>
+| ชื่อเกียรติบัตร 1 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2026 | [Open]([./certificates/cert-1.png](https://github.com/mznimk/certificates/blob/main/cert-1.png)) |
+| ชื่อเกียรติบัตร 2 | ชื่อหน่วยงาน/แพลตฟอร์ม | 2025 | [Open]([./certificates/cert-2.png](https://github.com/mznimk/certificates/blob/main/cert-2.png)) |
 
 ---
 
