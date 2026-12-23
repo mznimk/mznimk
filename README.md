@@ -1,5 +1,5 @@
 # Wachiravitch Thanyatorn
-**Student & Aspiring Developer**  
+**Student Information Technology**  
 📍 Krabi, Thailand  
 
 ---
